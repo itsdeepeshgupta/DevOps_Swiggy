@@ -10,7 +10,7 @@ COPY package*.json ./
 # Installation of npm dependency
 RUN npm install
 
-# Copy the application code
+
 COPY . .
 
 # Buildinf of the React app
